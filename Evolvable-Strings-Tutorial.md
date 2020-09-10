@@ -1,5 +1,3 @@
-# The Evolvable String Tutorial
-
 In this example project for the [Evolvable](https://github.com/mattruzicka/evolvable) Ruby gem, we'll walk through a slightly simplified implementation of the [evolve string](https://github.com/mattruzicka/evolve_string) command-line program by following the steps defined in Evolvable's [Getting Started](https://github.com/mattruzicka/evolvable#getting-started) guide.
 
 Using Evolvable, we'll build upon evolutionary processes such as selection, crossover, and mutation to evolve a population of randomized strings to match a target string, similarly to the way the above command-line program works.
