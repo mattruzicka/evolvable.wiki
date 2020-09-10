@@ -2,7 +2,7 @@
 
 In this example project for the [Evolvable](https://github.com/mattruzicka/evolvable) Ruby gem, we'll walk through a slightly simplified implementation of the [evolve string](https://github.com/mattruzicka/evolve_string) command-line program by following the steps defined in Evolvable's [Getting Started](https://github.com/mattruzicka/evolvable#getting-started) guide.
 
-Using Evolvable, we'll build upon evolutionary processes such as selection, crossover, and mutation to evolve a population of randomized strings to match a target string, similarly to the way the above comand-line program works.
+Using Evolvable, we'll build upon evolutionary processes such as selection, crossover, and mutation to evolve a population of randomized strings to match a target string, similarly to the way the above command-line program works.
 
 ### Step 1
 "Include the `Evolvable` module in the class for the instances you want to evolve."
@@ -97,12 +97,13 @@ population.evolve(goal_value: 34) # Might take a few seconds, but we can speed i
 You can try this for yourself by loading everything previously defined in IRB. Or perhaps more quickly by, by cloning the (evolvable repo)[https://github.com/mattruzicka/evolvable] and running `bin/console` at the command line in the evolvable directory.
 
 The below code should return "supercalifragilisticexpialidocious"
+
 ```ruby
 population.best_instance.find_genes(:char_genes).join
 ```
 
-### What's Happenning?
-It'd be nice if we could receive insight into what's happening when we run `population.evolve` by defining the [before_evolution hook](https://github.com/mattruzicka/evolvable#Evolvable-Hooks) which runs after each generation's [evaluation](https://github.com/mattruzicka/evolvable#Evaluation) and before each [evolution](https://github.com/mattruzicka/evolvable#Evolution). For each generation, we'll output the best instance's string representation, string matches count, and evolutions/generations count.
+### What's Happening?
+It'd be nice if we could receive insight into what's happening when we run `population.evolve` by defining the [before_evolution](https://github.com/mattruzicka/evolvable#Evolvable-Hooks) hook which runs after each generation's [evaluation](https://github.com/mattruzicka/evolvable#Evaluation) and before each [evolution](https://github.com/mattruzicka/evolvable#Evolution). For each generation, we'll output the best instance's string representation, string matches count, and evolutions/generations count.
 
 ```ruby
 class EvolvableString
