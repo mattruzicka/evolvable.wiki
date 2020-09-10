@@ -81,7 +81,7 @@ class EvolvableString
 end
 ```
 
-This method uses the [Evolvable#find_genes](https://github.com/mattruzicka/evolvable#find_genes) helper method to find all the gene objects configured under the `char_genes` key in the `.gene_space` method. It then iterates over each CharGene instance and compares its one-letter string with the target string. The "value" returned by this method equals the overall number of letters that an instance has in common with the target string.
+This method uses the [Evolvable#find_genes](https://github.com/mattruzicka/evolvable#find_geneskey) helper method to find all the gene objects configured under the `char_genes` key in the `.gene_space` method. It then iterates over each CharGene instance and compares its one-letter string with the target string. The "value" returned by this method equals the overall number of letters that an instance has in common with the target string.
 
 In the next step, when we start evolving, this value is used to select instances whose genes will be used to initialize future generations of instances. The Evolvable gem seeks to give you complete control in how you evaluate instances and populations. See [Evaluation](https://github.com/mattruzicka/evolvable#Evaluation) for more.
 
