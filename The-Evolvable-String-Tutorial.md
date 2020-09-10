@@ -89,7 +89,7 @@ In the next step, when we start evolving, this value is used to select instances
 ### Final Step
 "Initialize a population and start evolving."
 
-Check out the below section on [Populations](#Populations) for details on working with population objects, but here's the simplest way:
+Check out the section on [Populations](https://github.com/mattruzicka/evolvable#Populations) for details on working with population objects, but here's the simplest way:
 ```ruby
 population = EvolvableString.new_population
 population.evolve(goal_value: 34) # Might take a few seconds, but we can speed it up.
