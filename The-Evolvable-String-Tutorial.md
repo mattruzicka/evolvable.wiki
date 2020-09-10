@@ -42,7 +42,7 @@ This configures the types of genes that we want for each evolvable instance. In 
 
 For this example, `TARGET_STRING` is hardcoded as the string that our population of string instances will evolve towards. Often there is no known target when working with evolutionary algorithms, but we've hardcoded one for the sake of simplicity. This is one of the simplifications of the Evolvable Strings web demo (coming soon) which uses a separate length gene to determine the number of char genes for each instance.
 
-We've referenced the `CharGene` class which will be used to represent a single letter in the strings we want to evolve. Let's define it.
+Above we referenced the `CharGene` class which will be used to represent a single letter in the strings we want to evolve. Let's define it.
 
 ```ruby
 class CharGene
